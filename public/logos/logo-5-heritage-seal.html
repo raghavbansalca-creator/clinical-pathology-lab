@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Logo — Concept 5: Heritage Seal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .concept-label {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+  }
+  .concept-label h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #6c757d;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .concept-label .swatches {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .concept-label .swatch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .concept-label .swatch-circle {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1px solid #dee2e6;
+  }
+  .concept-label .swatch-hex {
+    font-family: 'Lora', serif;
+    font-size: 11px;
+    color: #868e96;
+  }
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .color-bar {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    margin-top: 36px;
+  }
+  .color-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .color-chip .circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #f0f0f0;
+  }
+  .color-chip .label {
+    font-family: 'Lora', serif;
+    font-size: 11px;
+    color: #adb5bd;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="concept-label">
+  <h2>Concept 5 — Heritage Seal</h2>
+  <div class="swatches">
+    <div class="swatch"><div class="swatch-circle" style="background:#800020"></div><span class="swatch-hex">#800020</span></div>
+    <div class="swatch"><div class="swatch-circle" style="background:#B8860B"></div><span class="swatch-hex">#B8860B</span></div>
+  </div>
+</div>
+
+<div class="logo-container">
+  <!-- Circular Seal -->
+  <svg width="260" height="260" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <!-- Path for top text arc -->
+      <path id="topArc" d="M130,130 m-100,0 a100,100 0 1,1 200,0" fill="none"/>
+      <!-- Path for bottom text arc -->
+      <path id="bottomArc" d="M130,130 m100,0 a100,100 0 1,1 -200,0" fill="none"/>
+    </defs>
+
+    <!-- Outer circle -->
+    <circle cx="130" cy="130" r="120" fill="none" stroke="#800020" stroke-width="3"/>
+
+    <!-- Inner circle -->
+    <circle cx="130" cy="130" r="98" fill="none" stroke="#800020" stroke-width="1.5"/>
+
+    <!-- Top arc text -->
+    <text font-family="'Cormorant Garamond', serif" font-size="13" fill="#800020" letter-spacing="4" font-weight="600">
+      <textPath href="#topArc" startOffset="50%" text-anchor="middle" style="font-variant: small-caps;">CLINICAL PATHOLOGY LAB</textPath>
+    </text>
+
+    <!-- Bottom arc text -->
+    <text font-family="'Cormorant Garamond', serif" font-size="11.5" fill="#800020" letter-spacing="3.5" font-weight="400">
+      <textPath href="#bottomArc" startOffset="50%" text-anchor="middle" style="font-variant: small-caps;">AGRA · EST. 1985 · INDIA</textPath>
+    </text>
+
+    <!-- Center microscope -->
+    <g transform="translate(130, 125)">
+      <!-- Body tube (vertical rectangle) -->
+      <rect x="-6" y="-38" width="12" height="40" rx="2" fill="none" stroke="#800020" stroke-width="2.5"/>
+      <!-- Eyepiece (circle at top) -->
+      <circle cx="0" cy="-44" r="8" fill="none" stroke="#800020" stroke-width="2.5"/>
+      <!-- Stage / base platform -->
+      <line x1="-18" y1="6" x2="18" y2="6" stroke="#800020" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Three objective lines radiating downward -->
+      <line x1="0" y1="6" x2="-16" y2="28" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="6" x2="0" y2="30" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="6" x2="16" y2="28" stroke="#800020" stroke-width="2" stroke-linecap="round"/>
+      <!-- Base -->
+      <line x1="-20" y1="30" x2="20" y2="30" stroke="#800020" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Left laurel -->
+    <g transform="translate(80, 118)" fill="#B8860B" stroke="#B8860B" stroke-width="0.5">
+      <!-- Stem -->
+      <path d="M20,30 Q10,15 14,-10" fill="none" stroke="#B8860B" stroke-width="1.5"/>
+      <!-- Leaves (elongated ellipses) -->
+      <ellipse cx="12" cy="20" rx="4" ry="9" transform="rotate(25, 12, 20)" opacity="0.9"/>
+      <ellipse cx="10" cy="8" rx="3.5" ry="8" transform="rotate(15, 10, 8)" opacity="0.9"/>
+      <ellipse cx="12" cy="-3" rx="3.5" ry="8" transform="rotate(5, 12, -3)" opacity="0.9"/>
+    </g>
+
+    <!-- Right laurel (mirrored) -->
+    <g transform="translate(180, 118) scale(-1,1) translate(-20, 0)" fill="#B8860B" stroke="#B8860B" stroke-width="0.5">
+      <!-- Stem -->
+      <path d="M20,30 Q10,15 14,-10" fill="none" stroke="#B8860B" stroke-width="1.5"/>
+      <!-- Leaves -->
+      <ellipse cx="12" cy="20" rx="4" ry="9" transform="rotate(25, 12, 20)" opacity="0.9"/>
+      <ellipse cx="10" cy="8" rx="3.5" ry="8" transform="rotate(15, 10, 8)" opacity="0.9"/>
+      <ellipse cx="12" cy="-3" rx="3.5" ry="8" transform="rotate(5, 12, -3)" opacity="0.9"/>
+    </g>
+  </svg>
+
+  <!-- CPL text below seal -->
+  <svg width="260" height="70" viewBox="0 0 260 70" xmlns="http://www.w3.org/2000/svg">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Lora:ital@1&display=swap');
+    </style>
+    <!-- CPL -->
+    <text x="130" y="28" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-weight="600" font-size="32" fill="#800020" letter-spacing="8">CPL</text>
+    <!-- Gold rule -->
+    <line x1="80" y1="38" x2="180" y2="38" stroke="#B8860B" stroke-width="1.5"/>
+    <!-- Diagnostic Services -->
+    <text x="130" y="58" text-anchor="middle" font-family="'Lora', serif" font-style="italic" font-weight="400" font-size="14" fill="#800020" letter-spacing="1">Diagnostic Services</text>
+  </svg>
+
+  <!-- Color Swatches -->
+  <div class="color-bar">
+    <div class="color-chip">
+      <div class="circle" style="background: #800020;"></div>
+      <span class="label">#800020</span>
+    </div>
+    <div class="color-chip">
+      <div class="circle" style="background: #B8860B;"></div>
+      <span class="label">#B8860B</span>
+    </div>
+    <div class="color-chip">
+      <div class="circle" style="background: #FFFFFF; border-color: #dee2e6;"></div>
+      <span class="label">#FFFFFF</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

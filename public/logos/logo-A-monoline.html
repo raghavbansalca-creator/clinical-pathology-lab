@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Logo — Variant A: Clean Monoline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background: #FFFFFF;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .top-bar {
+    width: 100%;
+    background: linear-gradient(135deg, #1E3A5F 0%, #2A4F7A 100%);
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .top-bar .variant {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .top-bar .tagline {
+    color: rgba(255,255,255,0.7);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+  .logo-stage {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 40px;
+  }
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+  .swatches-section {
+    padding: 30px 40px 20px;
+    text-align: center;
+  }
+  .swatches-section h3 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #94A3B8;
+    margin-bottom: 16px;
+  }
+  .swatches {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+  }
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .swatch-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid #F1F5F9;
+  }
+  .swatch-label {
+    font-size: 10px;
+    font-weight: 600;
+    color: #64748B;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .swatch-hex {
+    font-size: 11px;
+    font-weight: 500;
+    color: #94A3B8;
+    font-family: 'Courier New', monospace;
+  }
+  .notes-section {
+    padding: 20px 40px 50px;
+    max-width: 600px;
+    text-align: center;
+  }
+  .notes-section h3 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #94A3B8;
+    margin-bottom: 12px;
+  }
+  .notes-section p {
+    font-size: 13px;
+    color: #64748B;
+    line-height: 1.7;
+    font-weight: 400;
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <span class="variant">Variant A &mdash; Clean Monoline</span>
+  <span class="tagline">Simplified to its essence. One stroke, full identity.</span>
+</div>
+
+<div class="logo-stage">
+  <div class="logo-container">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+      <defs>
+        <style>
+          .mono-stroke { fill: none; stroke: #1E3A5F; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+          .mono-fill { fill: #1E3A5F; }
+          .red-fill { fill: #C62828; }
+        </style>
+      </defs>
+
+      <!-- MONOLINE MICROSCOPE + FLASK MERGED ICON -->
+      <g transform="translate(200, 95)">
+        <!-- Eyepiece at top -->
+        <ellipse cx="0" cy="-72" rx="12" ry="6" class="mono-stroke"/>
+        <!-- Eyepiece tube -->
+        <line x1="0" y1="-66" x2="0" y2="-52" class="mono-stroke"/>
+        <!-- Head/revolving nosepiece angle -->
+        <line x1="0" y1="-52" x2="0" y2="-42" class="mono-stroke"/>
+        <!-- Body tube — angled down-right -->
+        <line x1="0" y1="-42" x2="8" y2="-10" class="mono-stroke"/>
+        <!-- Stage area — horizontal line -->
+        <line x1="-22" y1="-10" x2="22" y2="-10" class="mono-stroke"/>
+
+        <!-- Objective lens hanging below stage -->
+        <line x1="8" y1="-10" x2="8" y2="-2" class="mono-stroke"/>
+        <circle cx="8" cy="0" r="3" class="mono-stroke"/>
+
+        <!-- Arm going down from body tube junction -->
+        <line x1="0" y1="-42" x2="-14" y2="-42" class="mono-stroke"/>
+        <line x1="-14" y1="-42" x2="-14" y2="20" class="mono-stroke"/>
+
+        <!-- Base — curved bottom -->
+        <path d="M-30,20 Q-30,30 -20,30 L10,30 Q20,30 20,20" class="mono-stroke"/>
+        <line x1="-30" y1="20" x2="20" y2="20" class="mono-stroke"/>
+
+        <!-- Flask flowing from right side of stage — continuous line -->
+        <path d="M22,-10 C36,-10 40,-4 40,6 L40,18 C40,28 36,34 28,34 L22,34 C16,34 12,28 12,18 L12,10" class="mono-stroke"/>
+        <!-- Flask liquid level line -->
+        <line x1="16" y1="20" x2="36" y2="20" class="mono-stroke" stroke-dasharray="2,3"/>
+
+        <!-- CPL CIRCLE BADGE — positioned at lens/stage area -->
+        <circle cx="8" cy="48" r="22" stroke="#1E3A5F" stroke-width="1.5" fill="white"/>
+        <text x="8" y="52" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="14" fill="#1E3A5F">CPL</text>
+        <!-- "Since 1985" below circle -->
+        <text x="8" y="80" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="500" font-size="7" fill="#1E3A5F" letter-spacing="1.5">SINCE 1985</text>
+      </g>
+
+      <!-- TEXT BLOCK -->
+      <g transform="translate(200, 225)">
+        <!-- CLINICAL -->
+        <text x="0" y="0" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="38" fill="#C62828" letter-spacing="4">CLINICAL</text>
+        <!-- TM -->
+        <text x="112" y="-14" text-anchor="start" font-family="Montserrat, sans-serif" font-weight="600" font-size="9" fill="#C62828">TM</text>
+        <!-- PATHOLOGY LAB -->
+        <text x="0" y="32" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="500" font-size="16" fill="#1E3A5F" letter-spacing="6">PATHOLOGY LAB</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<div class="swatches-section">
+  <h3>Color Palette</h3>
+  <div class="swatches">
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #1E3A5F;"></div>
+      <span class="swatch-label">Deep Navy</span>
+      <span class="swatch-hex">#1E3A5F</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #C62828;"></div>
+      <span class="swatch-label">Clinical Red</span>
+      <span class="swatch-hex">#C62828</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #FFFFFF; border-color: #CBD5E1;"></div>
+      <span class="swatch-label">White</span>
+      <span class="swatch-hex">#FFFFFF</span>
+    </div>
+  </div>
+</div>
+
+<div class="notes-section">
+  <h3>What Changed</h3>
+  <p>
+    The busy clip-art microscope and flask are replaced with a single continuous monoline illustration — one stroke weight throughout, no fills or gradients. The CPL badge is integrated into the instrument itself rather than floating separately. Typography moves to Montserrat with generous tracking. The result is one-color printable, scales from favicon to billboard, and reads as a premium diagnostic brand.
+  </p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Logo — Variant C: Droplet Scope</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #FFFFFF;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .top-bar {
+    width: 100%;
+    background: linear-gradient(135deg, #1E3A5F 0%, #2A4F7A 100%);
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .top-bar .variant {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .top-bar .tagline {
+    color: rgba(255,255,255,0.7);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+  .logo-stage {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 40px;
+  }
+  .swatches-section {
+    padding: 30px 40px 20px;
+    text-align: center;
+  }
+  .swatches-section h3 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #94A3B8;
+    margin-bottom: 16px;
+  }
+  .swatches {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+  }
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .swatch-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid #F1F5F9;
+  }
+  .swatch-label {
+    font-size: 10px;
+    font-weight: 600;
+    color: #64748B;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .swatch-hex {
+    font-size: 11px;
+    font-weight: 500;
+    color: #94A3B8;
+    font-family: 'Courier New', monospace;
+  }
+  .notes-section {
+    padding: 20px 40px 50px;
+    max-width: 600px;
+    text-align: center;
+  }
+  .notes-section h3 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #94A3B8;
+    margin-bottom: 12px;
+  }
+  .notes-section p {
+    font-size: 13px;
+    color: #64748B;
+    line-height: 1.7;
+    font-weight: 400;
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <span class="variant">Variant C &mdash; Droplet Scope</span>
+  <span class="tagline">Diagnosis inside every sample. Minimal, modern, meaningful.</span>
+</div>
+
+<div class="logo-stage">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+
+    <!-- BLOOD DROP WITH MICROSCOPE INSIDE -->
+    <g transform="translate(110, 120)">
+      <!-- Teardrop / blood drop outline -->
+      <path d="M0,-85 C-6,-70 -48,-20 -48,18 C-48,48 -26,72 0,72 C26,72 48,48 48,18 C48,-20 6,-70 0,-85 Z"
+            fill="none" stroke="#C62828" stroke-width="2.5" stroke-linejoin="round"/>
+
+      <!-- Simplified microscope inside the drop — minimal geometric lines -->
+      <!-- Eyepiece circle touching inner top -->
+      <circle cx="0" cy="-42" r="7" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+
+      <!-- Tube from eyepiece down -->
+      <line x1="0" y1="-35" x2="0" y2="-18" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Angled arm to objective -->
+      <line x1="0" y1="-18" x2="10" y2="2" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Stage — horizontal -->
+      <line x1="-14" y1="2" x2="14" y2="2" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Objective lens below stage -->
+      <line x1="10" y1="2" x2="10" y2="8" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="10" cy="10" r="2.5" fill="#1E3A5F"/>
+
+      <!-- Vertical arm -->
+      <line x1="-6" y1="-18" x2="-6" y2="24" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Base -->
+      <line x1="-20" y1="24" x2="8" y2="24" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Base foot with slight curve -->
+      <path d="M-22,28 C-22,24 -20,24 -20,24 L8,24 C8,24 10,24 10,28"
+            fill="none" stroke="#1E3A5F" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Small flask hint integrated into right side -->
+      <path d="M14,2 C20,2 22,6 22,12 L22,18 C22,24 20,28 16,28"
+            fill="none" stroke="#C62828" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+    </g>
+
+    <!-- CPL TEXT -->
+    <g transform="translate(190, 80)">
+      <text x="0" y="0" font-family="Inter, sans-serif" font-weight="700" font-size="64" fill="#1E3A5F" letter-spacing="-2">CPL</text>
+    </g>
+
+    <!-- Clinical Pathology Lab -->
+    <g transform="translate(192, 108)">
+      <text x="0" y="0" font-family="Inter, sans-serif" font-weight="400" font-size="16" fill="#64748B" letter-spacing="1">Clinical Pathology Lab</text>
+    </g>
+
+    <!-- Red accent line under name -->
+    <line x1="192" y1="118" x2="420" y2="118" stroke="#C62828" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Since 1985 . Agra -->
+    <g transform="translate(192, 142)">
+      <text x="0" y="0" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#94A3B8" letter-spacing="2">Since 1985</text>
+      <circle cx="96" cy="-3" r="1.5" fill="#CBD5E1"/>
+      <text x="104" y="0" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#94A3B8" letter-spacing="2">Agra</text>
+    </g>
+
+  </svg>
+</div>
+
+<div class="swatches-section">
+  <h3>Color Palette</h3>
+  <div class="swatches">
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #1E3A5F;"></div>
+      <span class="swatch-label">Deep Navy</span>
+      <span class="swatch-hex">#1E3A5F</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #C62828;"></div>
+      <span class="swatch-label">Clinical Red</span>
+      <span class="swatch-hex">#C62828</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #64748B;"></div>
+      <span class="swatch-label">Slate Gray</span>
+      <span class="swatch-hex">#64748B</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #94A3B8;"></div>
+      <span class="swatch-label">Light Slate</span>
+      <span class="swatch-hex">#94A3B8</span>
+    </div>
+  </div>
+</div>
+
+<div class="notes-section">
+  <h3>What Changed</h3>
+  <p>
+    The microscope is placed inside a blood-drop silhouette, creating a visual metaphor: every sample contains a diagnosis. The drop outline uses clinical red while the microscope inside is rendered in clean navy lines. Typography switches to Inter — the typeface of modern SaaS and health-tech brands. The circular CPL badge is dropped entirely in favor of bold "CPL" text, with a red accent line and muted location text. This is the most forward-looking variant.
+  </p>
+</div>
+
+</body>
+</html>

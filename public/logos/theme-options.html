@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Website Theme Options — Pastel Palettes</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Raleway', sans-serif;
+    background: #FFFFFF;
+    color: #2D3748;
+    line-height: 1.6;
+  }
+
+  .page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  .page-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    color: #1E3A5F;
+    margin-bottom: 8px;
+  }
+
+  .page-subtitle {
+    text-align: center;
+    color: #64748B;
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .logo-ref {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+
+  .logo-swatch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #475569;
+  }
+
+  .logo-swatch span {
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(0,0,0,.1);
+  }
+
+  /* ---------- option block ---------- */
+  .option-block {
+    margin-bottom: 64px;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,.06);
+  }
+
+  .option-label {
+    padding: 20px 28px;
+    background: #F8FAFC;
+    border-bottom: 1px solid #E2E8F0;
+  }
+
+  .option-label h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1E3A5F;
+  }
+
+  .option-label h2 em {
+    font-style: normal;
+    font-weight: 500;
+    color: #64748B;
+    font-size: 15px;
+    margin-left: 6px;
+  }
+
+  /* --- mockup --- */
+  .mockup {
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.04);
+  }
+
+  /* mini header */
+  .mock-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .6px;
+    color: #fff;
+  }
+
+  .mock-header .nav {
+    display: flex;
+    gap: 16px;
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: .3px;
+  }
+
+  .mock-header .nav span { opacity: .85; cursor: default; }
+
+  /* hero */
+  .mock-hero {
+    padding: 32px 28px;
+    text-align: center;
+  }
+
+  .mock-hero h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .mock-hero p {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+
+  .mock-hero .cta {
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+    border: none;
+    cursor: default;
+    letter-spacing: .3px;
+  }
+
+  /* cards row */
+  .mock-cards {
+    display: flex;
+    gap: 12px;
+    padding: 0 28px 24px;
+    justify-content: center;
+  }
+
+  .mock-card {
+    flex: 1;
+    max-width: 180px;
+    border-radius: 8px;
+    padding: 14px 12px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  .mock-card .dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    margin: 0 auto 8px;
+  }
+
+  .mock-card .card-desc {
+    font-weight: 400;
+    font-size: 10px;
+    margin-top: 4px;
+  }
+
+  /* CTA banner */
+  .mock-cta-banner {
+    padding: 16px 28px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: .3px;
+  }
+
+  /* footer */
+  .mock-footer {
+    padding: 14px 28px;
+    font-size: 10px;
+    color: rgba(255,255,255,.7);
+    text-align: center;
+  }
+
+  /* ---------- palette row ---------- */
+  .palette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    padding: 20px 28px 0;
+  }
+
+  .palette-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .palette-circle {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(0,0,0,.1);
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+
+  .palette-hex {
+    font-size: 9px;
+    font-weight: 600;
+    color: #475569;
+    font-family: 'Courier New', monospace;
+  }
+
+  .palette-name {
+    font-size: 8px;
+    color: #94A3B8;
+    max-width: 56px;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  /* ---------- CSS vars block ---------- */
+  .css-vars {
+    margin: 16px 28px 0;
+    background: #F1F5F9;
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #334155;
+    overflow-x: auto;
+    white-space: pre;
+  }
+
+  /* mood */
+  .mood {
+    padding: 16px 28px 24px;
+    text-align: center;
+  }
+
+  .mood-tag {
+    display: inline-block;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #475569;
+    background: #F1F5F9;
+    border: 1px solid #E2E8F0;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1 class="page-title">CPL Website Theme Options</h1>
+  <p class="page-subtitle">Pastel palettes that complement the Clinical Pathology Lab logo</p>
+  <div class="logo-ref">
+    <div class="logo-swatch"><span style="background:#1E3A5F"></span> Deep Navy #1E3A5F</div>
+    <div class="logo-swatch"><span style="background:#1A4B8C"></span> Heritage Blue #1A4B8C</div>
+    <div class="logo-swatch"><span style="background:#C62828"></span> Clinical Red #C62828</div>
+  </div>
+
+  <!-- ==================== OPTION 1 ==================== -->
+  <div class="option-block">
+    <div class="option-label"><h2>Option 1: Clinical Frost <em>Cool Blue Pastels</em></h2></div>
+
+    <div class="mockup">
+      <!-- Header -->
+      <div class="mock-header" style="background:#1E3A5F;">
+        <div>CLINICAL PATHOLOGY LAB</div>
+        <div class="nav"><span>Home</span><span>Services</span><span>Reports</span><span>Contact</span></div>
+      </div>
+      <!-- Hero -->
+      <div class="mock-hero" style="background:#E8EEF4;">
+        <h3 style="color:#1E3A5F;">Trusted Diagnostics, Accurate Results</h3>
+        <p style="color:#1A4B8C;">NABL accredited lab with 20+ years of excellence in clinical pathology.</p>
+        <div class="cta" style="background:#C62828;">Book a Test</div>
+      </div>
+      <!-- Cards -->
+      <div class="mock-cards" style="background:#F0F4F8;">
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#2D3748;">
+          <div class="dot" style="background:#1E3A5F;"></div>
+          Blood Tests
+          <div class="card-desc" style="color:#94A3B8;">Complete blood count, lipid profile & more</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#2D3748;">
+          <div class="dot" style="background:#1A4B8C;"></div>
+          Urine Analysis
+          <div class="card-desc" style="color:#94A3B8;">Routine & microscopic examination</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#2D3748;">
+          <div class="dot" style="background:#C62828;"></div>
+          Health Packages
+          <div class="card-desc" style="color:#94A3B8;">Comprehensive wellness check-ups</div>
+        </div>
+      </div>
+      <!-- CTA Banner -->
+      <div class="mock-cta-banner" style="background:#C62828;">
+        Call Now: +91 562-XXX-XXXX &mdash; Home Sample Collection Available
+      </div>
+      <!-- Footer -->
+      <div class="mock-footer" style="background:#152D4A;">
+        &copy; 2026 Clinical Pathology Lab, Agra. All rights reserved.
+      </div>
+    </div>
+
+    <div class="palette">
+      <div class="palette-item"><div class="palette-circle" style="background:#F0F4F8"></div><div class="palette-hex">#F0F4F8</div><div class="palette-name">Background</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FFFFFF"></div><div class="palette-hex">#FFFFFF</div><div class="palette-name">Card</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#1E3A5F"></div><div class="palette-hex">#1E3A5F</div><div class="palette-name">Primary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#E8EEF4"></div><div class="palette-hex">#E8EEF4</div><div class="palette-name">Primary Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#1A4B8C"></div><div class="palette-hex">#1A4B8C</div><div class="palette-name">Secondary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#C62828"></div><div class="palette-hex">#C62828</div><div class="palette-name">Accent</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FDEAEA"></div><div class="palette-hex">#FDEAEA</div><div class="palette-name">Accent Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#2D3748"></div><div class="palette-hex">#2D3748</div><div class="palette-name">Text</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#94A3B8"></div><div class="palette-hex">#94A3B8</div><div class="palette-name">Muted</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#E2E8F0"></div><div class="palette-hex">#E2E8F0</div><div class="palette-name">Border</div></div>
+    </div>
+
+    <div class="css-vars">:root {
+  /* Clinical Frost — Cool Blue Pastels */
+  --background: #F0F4F8;
+  --card: #FFFFFF;
+  --primary: #1E3A5F;
+  --primary-light: #E8EEF4;
+  --secondary: #1A4B8C;
+  --accent: #C62828;
+  --accent-light: #FDEAEA;
+  --text: #2D3748;
+  --muted: #94A3B8;
+  --border: #E2E8F0;
+}</div>
+
+    <div class="mood"><span class="mood-tag">Clean clinical feel, like a modern hospital website</span></div>
+  </div>
+
+  <!-- ==================== OPTION 2 ==================== -->
+  <div class="option-block">
+    <div class="option-label"><h2>Option 2: Warm Linen <em>Warm Cream Pastels</em></h2></div>
+
+    <div class="mockup">
+      <div class="mock-header" style="background:#1E3A5F;">
+        <div>CLINICAL PATHOLOGY LAB</div>
+        <div class="nav"><span>Home</span><span>Services</span><span>Reports</span><span>Contact</span></div>
+      </div>
+      <div class="mock-hero" style="background:#F5F0E8;">
+        <h3 style="color:#1E3A5F;">Your Family's Health Partner</h3>
+        <p style="color:#1A4B8C;">Compassionate care with precise diagnostics — serving Agra since 2004.</p>
+        <div class="cta" style="background:#C62828;">Book a Test</div>
+      </div>
+      <div class="mock-cards" style="background:#FAFAF7;">
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E8E4DC; color:#3E3232;">
+          <div class="dot" style="background:#1E3A5F;"></div>
+          Blood Tests
+          <div class="card-desc" style="color:#9CA3AF;">Complete blood count, lipid profile & more</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E8E4DC; color:#3E3232;">
+          <div class="dot" style="background:#1A4B8C;"></div>
+          Urine Analysis
+          <div class="card-desc" style="color:#9CA3AF;">Routine & microscopic examination</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E8E4DC; color:#3E3232;">
+          <div class="dot" style="background:#C62828;"></div>
+          Health Packages
+          <div class="card-desc" style="color:#9CA3AF;">Comprehensive wellness check-ups</div>
+        </div>
+      </div>
+      <div class="mock-cta-banner" style="background:#C62828;">
+        Call Now: +91 562-XXX-XXXX &mdash; Home Sample Collection Available
+      </div>
+      <div class="mock-footer" style="background:#152D4A;">
+        &copy; 2026 Clinical Pathology Lab, Agra. All rights reserved.
+      </div>
+    </div>
+
+    <div class="palette">
+      <div class="palette-item"><div class="palette-circle" style="background:#FAFAF7"></div><div class="palette-hex">#FAFAF7</div><div class="palette-name">Background</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FFFFFF"></div><div class="palette-hex">#FFFFFF</div><div class="palette-name">Card</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#1E3A5F"></div><div class="palette-hex">#1E3A5F</div><div class="palette-name">Primary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#F5F0E8"></div><div class="palette-hex">#F5F0E8</div><div class="palette-name">Primary Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#1A4B8C"></div><div class="palette-hex">#1A4B8C</div><div class="palette-name">Secondary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#C62828"></div><div class="palette-hex">#C62828</div><div class="palette-name">Accent</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FFF5F5"></div><div class="palette-hex">#FFF5F5</div><div class="palette-name">Accent Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#3E3232"></div><div class="palette-hex">#3E3232</div><div class="palette-name">Text</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#9CA3AF"></div><div class="palette-hex">#9CA3AF</div><div class="palette-name">Muted</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#E8E4DC"></div><div class="palette-hex">#E8E4DC</div><div class="palette-name">Border</div></div>
+    </div>
+
+    <div class="css-vars">:root {
+  /* Warm Linen — Warm Cream Pastels */
+  --background: #FAFAF7;
+  --card: #FFFFFF;
+  --primary: #1E3A5F;
+  --primary-light: #F5F0E8;
+  --secondary: #1A4B8C;
+  --accent: #C62828;
+  --accent-light: #FFF5F5;
+  --text: #3E3232;
+  --muted: #9CA3AF;
+  --border: #E8E4DC;
+}</div>
+
+    <div class="mood"><span class="mood-tag">Warm, approachable, less clinical — patients feel comfortable</span></div>
+  </div>
+
+  <!-- ==================== OPTION 3 ==================== -->
+  <div class="option-block">
+    <div class="option-label"><h2>Option 3: Slate & Rose <em>Sophisticated Pastels</em></h2></div>
+
+    <div class="mockup">
+      <div class="mock-header" style="background:#1E3A5F;">
+        <div>CLINICAL PATHOLOGY LAB</div>
+        <div class="nav"><span>Home</span><span>Services</span><span>Reports</span><span>Contact</span></div>
+      </div>
+      <div class="mock-hero" style="background:#EEF0F6;">
+        <h3 style="color:#1E3A5F;">Precision Diagnostics You Can Trust</h3>
+        <p style="color:#4A5568;">State-of-the-art laboratory with internationally benchmarked protocols.</p>
+        <div class="cta" style="background:#B91C1C;">Book a Test</div>
+      </div>
+      <div class="mock-cards" style="background:#F8F9FC;">
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#1A202C;">
+          <div class="dot" style="background:#1E3A5F;"></div>
+          Blood Tests
+          <div class="card-desc" style="color:#A0AEC0;">Complete blood count, lipid profile & more</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#1A202C;">
+          <div class="dot" style="background:#4A5568;"></div>
+          Urine Analysis
+          <div class="card-desc" style="color:#A0AEC0;">Routine & microscopic examination</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#1A202C;">
+          <div class="dot" style="background:#B91C1C;"></div>
+          Health Packages
+          <div class="card-desc" style="color:#A0AEC0;">Comprehensive wellness check-ups</div>
+        </div>
+      </div>
+      <div class="mock-cta-banner" style="background:#B91C1C;">
+        Call Now: +91 562-XXX-XXXX &mdash; Home Sample Collection Available
+      </div>
+      <div class="mock-footer" style="background:#152D4A;">
+        &copy; 2026 Clinical Pathology Lab, Agra. All rights reserved.
+      </div>
+    </div>
+
+    <div class="palette">
+      <div class="palette-item"><div class="palette-circle" style="background:#F8F9FC"></div><div class="palette-hex">#F8F9FC</div><div class="palette-name">Background</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FFFFFF"></div><div class="palette-hex">#FFFFFF</div><div class="palette-name">Card</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#1E3A5F"></div><div class="palette-hex">#1E3A5F</div><div class="palette-name">Primary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#EEF0F6"></div><div class="palette-hex">#EEF0F6</div><div class="palette-name">Primary Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#4A5568"></div><div class="palette-hex">#4A5568</div><div class="palette-name">Secondary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#B91C1C"></div><div class="palette-hex">#B91C1C</div><div class="palette-name">Accent</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FEE2E2"></div><div class="palette-hex">#FEE2E2</div><div class="palette-name">Accent Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#1A202C"></div><div class="palette-hex">#1A202C</div><div class="palette-name">Text</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#A0AEC0"></div><div class="palette-hex">#A0AEC0</div><div class="palette-name">Muted</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#E2E8F0"></div><div class="palette-hex">#E2E8F0</div><div class="palette-name">Border</div></div>
+    </div>
+
+    <div class="css-vars">:root {
+  /* Slate & Rose — Sophisticated Pastels */
+  --background: #F8F9FC;
+  --card: #FFFFFF;
+  --primary: #1E3A5F;
+  --primary-light: #EEF0F6;
+  --secondary: #4A5568;
+  --accent: #B91C1C;
+  --accent-light: #FEE2E2;
+  --text: #1A202C;
+  --muted: #A0AEC0;
+  --border: #E2E8F0;
+}</div>
+
+    <div class="mood"><span class="mood-tag">Premium, sophisticated — like a high-end diagnostic chain</span></div>
+  </div>
+
+  <!-- ==================== OPTION 4 ==================== -->
+  <div class="option-block">
+    <div class="option-label"><h2>Option 4: Sky Blue <em>Bright & Friendly Pastels</em></h2></div>
+
+    <div class="mockup">
+      <div class="mock-header" style="background:#1E3A5F;">
+        <div>CLINICAL PATHOLOGY LAB</div>
+        <div class="nav"><span>Home</span><span>Services</span><span>Reports</span><span>Contact</span></div>
+      </div>
+      <div class="mock-hero" style="background:#EBF8FF;">
+        <h3 style="color:#1E3A5F;">Modern Testing, Faster Results</h3>
+        <p style="color:#2B6CB0;">Quick, reliable diagnostics with same-day digital reports.</p>
+        <div class="cta" style="background:#E53E3E;">Book a Test</div>
+      </div>
+      <div class="mock-cards" style="background:#F7FAFC;">
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#2D3748;">
+          <div class="dot" style="background:#1E3A5F;"></div>
+          Blood Tests
+          <div class="card-desc" style="color:#A0AEC0;">Complete blood count, lipid profile & more</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#2D3748;">
+          <div class="dot" style="background:#2B6CB0;"></div>
+          Urine Analysis
+          <div class="card-desc" style="color:#A0AEC0;">Routine & microscopic examination</div>
+        </div>
+        <div class="mock-card" style="background:#FFFFFF; border:1px solid #E2E8F0; color:#2D3748;">
+          <div class="dot" style="background:#E53E3E;"></div>
+          Health Packages
+          <div class="card-desc" style="color:#A0AEC0;">Comprehensive wellness check-ups</div>
+        </div>
+      </div>
+      <div class="mock-cta-banner" style="background:#E53E3E;">
+        Call Now: +91 562-XXX-XXXX &mdash; Home Sample Collection Available
+      </div>
+      <div class="mock-footer" style="background:#152D4A;">
+        &copy; 2026 Clinical Pathology Lab, Agra. All rights reserved.
+      </div>
+    </div>
+
+    <div class="palette">
+      <div class="palette-item"><div class="palette-circle" style="background:#F7FAFC"></div><div class="palette-hex">#F7FAFC</div><div class="palette-name">Background</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FFFFFF"></div><div class="palette-hex">#FFFFFF</div><div class="palette-name">Card</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#1E3A5F"></div><div class="palette-hex">#1E3A5F</div><div class="palette-name">Primary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#EBF8FF"></div><div class="palette-hex">#EBF8FF</div><div class="palette-name">Primary Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#2B6CB0"></div><div class="palette-hex">#2B6CB0</div><div class="palette-name">Secondary</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#E53E3E"></div><div class="palette-hex">#E53E3E</div><div class="palette-name">Accent</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#FFF5F5"></div><div class="palette-hex">#FFF5F5</div><div class="palette-name">Accent Light</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#2D3748"></div><div class="palette-hex">#2D3748</div><div class="palette-name">Text</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#A0AEC0"></div><div class="palette-hex">#A0AEC0</div><div class="palette-name">Muted</div></div>
+      <div class="palette-item"><div class="palette-circle" style="background:#E2E8F0"></div><div class="palette-hex">#E2E8F0</div><div class="palette-name">Border</div></div>
+    </div>
+
+    <div class="css-vars">:root {
+  /* Sky Blue — Bright & Friendly Pastels */
+  --background: #F7FAFC;
+  --card: #FFFFFF;
+  --primary: #1E3A5F;
+  --primary-light: #EBF8FF;
+  --secondary: #2B6CB0;
+  --accent: #E53E3E;
+  --accent-light: #FFF5F5;
+  --text: #2D3748;
+  --muted: #A0AEC0;
+  --border: #E2E8F0;
+}</div>
+
+    <div class="mood"><span class="mood-tag">Friendly, modern, approachable — appeals to younger demographics</span></div>
+  </div>
+
+</div>
+</body>
+</html>

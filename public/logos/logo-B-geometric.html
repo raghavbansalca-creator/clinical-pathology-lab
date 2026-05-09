@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Logo — Variant B: Geometric Shield</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #FFFFFF;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .top-bar {
+    width: 100%;
+    background: linear-gradient(135deg, #1E3A5F 0%, #2A4F7A 100%);
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .top-bar .variant {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .top-bar .tagline {
+    color: rgba(255,255,255,0.7);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+  .logo-stage {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 40px;
+  }
+  .swatches-section {
+    padding: 30px 40px 20px;
+    text-align: center;
+  }
+  .swatches-section h3 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #94A3B8;
+    margin-bottom: 16px;
+  }
+  .swatches {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+  }
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .swatch-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid #F1F5F9;
+  }
+  .swatch-label {
+    font-size: 10px;
+    font-weight: 600;
+    color: #64748B;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .swatch-hex {
+    font-size: 11px;
+    font-weight: 500;
+    color: #94A3B8;
+    font-family: 'Courier New', monospace;
+  }
+  .notes-section {
+    padding: 20px 40px 50px;
+    max-width: 600px;
+    text-align: center;
+  }
+  .notes-section h3 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #94A3B8;
+    margin-bottom: 12px;
+  }
+  .notes-section p {
+    font-size: 13px;
+    color: #64748B;
+    line-height: 1.7;
+    font-weight: 400;
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <span class="variant">Variant B &mdash; Geometric Shield</span>
+  <span class="tagline">Institutional authority. Abstracted precision.</span>
+</div>
+
+<div class="logo-stage">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" width="520" height="280">
+    <defs>
+      <clipPath id="shield-clip">
+        <rect x="20" y="20" width="160" height="200" rx="16"/>
+      </clipPath>
+    </defs>
+
+    <!-- SHIELD / ROUNDED RECTANGLE -->
+    <rect x="20" y="30" width="160" height="200" rx="16" ry="16"
+          fill="none" stroke="#1E3A5F" stroke-width="2.5"/>
+
+    <!-- GEOMETRIC MICROSCOPE INSIDE SHIELD -->
+    <g transform="translate(80, 70)">
+      <!-- Eyepiece — circle outline at top -->
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#1E3A5F" stroke-width="2.5"/>
+      <!-- Small connector line -->
+      <rect x="-4" y="14" width="8" height="6" rx="1" fill="#1E3A5F"/>
+
+      <!-- Body tube — solid rectangle -->
+      <rect x="-10" y="22" width="20" height="52" rx="3" fill="#1E3A5F"/>
+
+      <!-- Stage platform -->
+      <rect x="-24" y="60" width="48" height="5" rx="2" fill="#1E3A5F"/>
+
+      <!-- Base — trapezoid/triangle -->
+      <polygon points="-28,78 28,78 20,100 -20,100" fill="#1E3A5F"/>
+      <!-- Base bottom bar -->
+      <rect x="-26" y="100" width="52" height="5" rx="2" fill="#1E3A5F"/>
+
+      <!-- FLASK — overlapping from right side in red -->
+      <g transform="translate(22, 30)">
+        <!-- Flask neck -->
+        <rect x="-4" y="0" width="8" height="18" rx="2" fill="#C62828"/>
+        <!-- Flask body — rounded bottom -->
+        <path d="M-4,18 L-4,14 L-16,36 C-18,42 -14,48 -6,48 L6,48 C14,48 18,42 16,36 L4,14 L4,18" fill="#C62828"/>
+        <!-- Flask highlight -->
+        <ellipse cx="0" cy="38" rx="6" ry="4" fill="#E53935" opacity="0.4"/>
+      </g>
+    </g>
+
+    <!-- CPL TEXT — right of shield -->
+    <g transform="translate(220, 110)">
+      <text x="0" y="0" font-family="Poppins, sans-serif" font-weight="800" font-size="72" fill="#1E3A5F" letter-spacing="-1">CPL</text>
+    </g>
+
+    <!-- CLINICAL PATHOLOGY LAB — below CPL -->
+    <g transform="translate(222, 145)">
+      <text x="0" y="0" font-family="Poppins, sans-serif" font-weight="700" font-size="15" fill="#C62828" letter-spacing="2">CLINICAL</text>
+      <text x="118" y="0" font-family="Poppins, sans-serif" font-weight="500" font-size="15" fill="#1E3A5F" letter-spacing="2">PATHOLOGY LAB</text>
+    </g>
+
+    <!-- Est. 1985 -->
+    <g transform="translate(222, 172)">
+      <circle cx="0" cy="-4" r="2" fill="#94A3B8"/>
+      <text x="10" y="0" font-family="Poppins, sans-serif" font-weight="500" font-size="11" fill="#94A3B8" letter-spacing="2">EST. 1985</text>
+    </g>
+
+    <!-- Thin accent line -->
+    <line x1="222" y1="130" x2="480" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+
+  </svg>
+</div>
+
+<div class="swatches-section">
+  <h3>Color Palette</h3>
+  <div class="swatches">
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #1E3A5F;"></div>
+      <span class="swatch-label">Deep Navy</span>
+      <span class="swatch-hex">#1E3A5F</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #C62828;"></div>
+      <span class="swatch-label">Clinical Red</span>
+      <span class="swatch-hex">#C62828</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #94A3B8;"></div>
+      <span class="swatch-label">Slate</span>
+      <span class="swatch-hex">#94A3B8</span>
+    </div>
+    <div class="swatch">
+      <div class="swatch-circle" style="background: #FFFFFF; border-color: #CBD5E1;"></div>
+      <span class="swatch-label">White</span>
+      <span class="swatch-hex">#FFFFFF</span>
+    </div>
+  </div>
+</div>
+
+<div class="notes-section">
+  <h3>What Changed</h3>
+  <p>
+    The microscope is abstracted into pure geometric forms — circle, rectangle, trapezoid — stacked with mathematical precision. The flask overlaps in red, creating a distinctive two-tone mark. A rounded-rectangle shield provides institutional gravitas. "CPL" is set in Poppins ExtraBold at hero scale, with the full name and establishment date below a subtle divider line. This version trades organic illustration for confident geometry.
+  </p>
+</div>
+
+</body>
+</html>

@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Warm Linen — Pastel Theme (complements CPL logo) */
+  --color-primary: #1E3A5F;
+  --color-primary-light: #F5F0E8;
+  --color-primary-dark: #152B47;
+  --color-secondary: #1A4B8C;
+  --color-secondary-light: #E8EEF4;
+  --color-accent: #C62828;
+  --color-accent-light: #FFF5F5;
+  --color-dark: #3E3232;
+  --color-light: #FAFAF7;
+  --color-success: #27AE60;
+  --color-alert: #C62828;
+  --color-muted: #9CA3AF;
+  --color-border: #E8E4DC;
+  --color-surface: #FFFFFF;
+  --color-warm-bg: #F5F0E8;
+  --font-sans: var(--font-raleway);
+  --font-body: var(--font-raleway);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), system-ui, sans-serif;
+  color: var(--color-dark);
+  background: #FAFAF7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* WhatsApp floating button pulse animation */
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+.whatsapp-pulse::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  background: #25D366;
+  animation: pulse-ring 2s ease-out infinite;
+  z-index: -1;
 }

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Logo — Concept 4: Pulse Mark</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .concept-label {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+  }
+  .concept-label h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #6c757d;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .concept-label .swatches {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .concept-label .swatch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .concept-label .swatch-circle {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1px solid #dee2e6;
+  }
+  .concept-label .swatch-hex {
+    font-size: 11px;
+    color: #868e96;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+  .logo-main {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  .color-bar {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+  }
+  .color-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .color-chip .circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #f0f0f0;
+  }
+  .color-chip .label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    color: #adb5bd;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="concept-label">
+  <h2>Concept 4 — Pulse Mark</h2>
+  <div class="swatches">
+    <div class="swatch"><div class="swatch-circle" style="background:#1A1A2E"></div><span class="swatch-hex">#1A1A2E</span></div>
+    <div class="swatch"><div class="swatch-circle" style="background:#FF6B6B"></div><span class="swatch-hex">#FF6B6B</span></div>
+    <div class="swatch"><div class="swatch-circle" style="background:#6C757D"></div><span class="swatch-hex">#6C757D</span></div>
+  </div>
+</div>
+
+<div class="logo-container">
+  <div class="logo-main">
+    <!-- Square Grid Icon -->
+    <svg width="120" height="120" viewBox="-6 -6 132 132" xmlns="http://www.w3.org/2000/svg">
+      <!-- Top-left: C (three-quarter circle) -->
+      <path d="M48,12 A24,24 0 1,0 48,48" fill="none" stroke="#1A1A2E" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Top-right: P (vertical bar + half circle on right) -->
+      <g transform="translate(72, 6)">
+        <line x1="0" y1="0" x2="0" y2="42" stroke="#1A1A2E" stroke-width="4" stroke-linecap="round"/>
+        <path d="M0,0 A12,12 0 0,1 0,24" fill="none" stroke="#1A1A2E" stroke-width="4" stroke-linecap="round" transform="translate(0,0)"/>
+      </g>
+
+      <!-- Bottom-left: L (right angle) -->
+      <g transform="translate(6, 72)">
+        <polyline points="0,0 0,36 30,36" fill="none" stroke="#1A1A2E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Bottom-right: ECG heartbeat line, extending 5% beyond -->
+      <polyline points="-6,90 66,90 78,90 84,72 90,108 96,66 102,96 108,90 126,90"
+                fill="none" stroke="#FF6B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+
+    <!-- Text Block -->
+    <svg width="280" height="110" viewBox="0 0 280 110" xmlns="http://www.w3.org/2000/svg">
+      <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&display=swap');
+      </style>
+      <!-- CLINICAL -->
+      <text x="0" y="28" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="26" fill="#1A1A2E" letter-spacing="2">CLINICAL</text>
+      <!-- PATHOLOGY -->
+      <text x="0" y="56" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="26" fill="#1A1A2E" letter-spacing="2">PATHOLOGY</text>
+      <!-- LAB -->
+      <text x="0" y="84" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="26" fill="#1A1A2E" letter-spacing="2">LAB</text>
+      <!-- Agra | Est. 1985 -->
+      <text x="0" y="106" font-family="'Space Grotesk', sans-serif" font-weight="300" font-size="13" fill="#6C757D" letter-spacing="1.5">Agra  |  Est. 1985</text>
+    </svg>
+  </div>
+
+  <!-- Color Swatches -->
+  <div class="color-bar">
+    <div class="color-chip">
+      <div class="circle" style="background: #1A1A2E;"></div>
+      <span class="label">#1A1A2E</span>
+    </div>
+    <div class="color-chip">
+      <div class="circle" style="background: #FF6B6B;"></div>
+      <span class="label">#FF6B6B</span>
+    </div>
+    <div class="color-chip">
+      <div class="circle" style="background: #6C757D;"></div>
+      <span class="label">#6C757D</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

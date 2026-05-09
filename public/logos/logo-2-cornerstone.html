@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPL Logo — Concept 2: Cornerstone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Source Sans 3', sans-serif;
+  }
+  .concept-label {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+  }
+  .concept-label h2 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #6c757d;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .concept-label .swatches {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .concept-label .swatch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .concept-label .swatch-circle {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1px solid #dee2e6;
+  }
+  .concept-label .swatch-hex {
+    font-size: 11px;
+    color: #868e96;
+  }
+  .logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+  .logo-main {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  .color-bar {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+  }
+  .color-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .color-chip .circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #f0f0f0;
+  }
+  .color-chip .label {
+    font-size: 11px;
+    color: #adb5bd;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="concept-label">
+  <h2>Concept 2 — Cornerstone</h2>
+  <div class="swatches">
+    <div class="swatch"><div class="swatch-circle" style="background:#14213D"></div><span class="swatch-hex">#14213D</span></div>
+    <div class="swatch"><div class="swatch-circle" style="background:#C9A227"></div><span class="swatch-hex">#C9A227</span></div>
+    <div class="swatch"><div class="swatch-circle" style="background:#6C757D"></div><span class="swatch-hex">#6C757D</span></div>
+  </div>
+</div>
+
+<div class="logo-container">
+  <div class="logo-main">
+    <!-- Shield Icon -->
+    <svg width="110" height="130" viewBox="0 0 110 130" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="shield-clip">
+          <path d="M55,4 L104,20 L104,75 C104,95 80,115 55,126 C30,115 6,95 6,75 L6,20 Z"/>
+        </clipPath>
+      </defs>
+      <!-- Shield outline in gold -->
+      <path d="M55,4 L104,20 L104,75 C104,95 80,115 55,126 C30,115 6,95 6,75 L6,20 Z" fill="none" stroke="#C9A227" stroke-width="2.5"/>
+      <!-- Left half solid -->
+      <rect x="6" y="4" width="49" height="122" fill="#14213D" clip-path="url(#shield-clip)"/>
+      <!-- Right half — horizontal bars -->
+      <g clip-path="url(#shield-clip)">
+        <rect x="55" y="28" width="46" height="14" fill="#14213D" rx="1"/>
+        <rect x="55" y="50" width="38" height="14" fill="#14213D" rx="1"/>
+        <rect x="55" y="72" width="30" height="14" fill="#14213D" rx="1"/>
+      </g>
+      <!-- EST. 1985 at bottom -->
+      <text x="55" y="116" text-anchor="middle" font-family="'Source Sans 3', sans-serif" font-weight="300" font-size="9" fill="#C9A227" letter-spacing="2">EST. 1985</text>
+    </svg>
+
+    <!-- Text Block -->
+    <svg width="320" height="100" viewBox="0 0 320 100" xmlns="http://www.w3.org/2000/svg">
+      <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@300;400&display=swap');
+      </style>
+      <!-- CPL -->
+      <text x="0" y="42" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="42" fill="#14213D" letter-spacing="5">CPL</text>
+      <!-- Gold rule -->
+      <line x1="0" y1="54" x2="160" y2="54" stroke="#C9A227" stroke-width="1.5"/>
+      <!-- Clinical Pathology Lab -->
+      <text x="0" y="76" font-family="'Source Sans 3', sans-serif" font-weight="300" font-size="16" fill="#6C757D" letter-spacing="1.5">Clinical Pathology Lab</text>
+    </svg>
+  </div>
+
+  <!-- Color Swatches -->
+  <div class="color-bar">
+    <div class="color-chip">
+      <div class="circle" style="background: #14213D;"></div>
+      <span class="label">#14213D</span>
+    </div>
+    <div class="color-chip">
+      <div class="circle" style="background: #C9A227;"></div>
+      <span class="label">#C9A227</span>
+    </div>
+    <div class="color-chip">
+      <div class="circle" style="background: #6C757D;"></div>
+      <span class="label">#6C757D</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
